@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="art_titles">
+        <item>Morning in a Pine Forest</item>
+        <item>Reply of the Zaporozhian Cossacks</item>
+        <item>Seaport at Sunset</item>
+        <item>View of the Basin of San Marco</item>
+        <item>Rue de Castiglione</item>
+    </string-array>
+
+    <string-array name="art_authors">
+        <item>Ivan Shishkin</item>
+        <item>Ilya Repin</item>
+        <item>André Le Nôtre</item>
+        <item>Canaletto</item>
+        <item>Giuseppe Canella</item>
+    </string-array>
+
+    <string-array name="art_years">
+        <item>1889</item>
+        <item>1890</item>
+        <item>1693</item>
+        <item>1768</item>
+        <item>1829</item>
+    </string-array>
+</resources>

@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">Lab2ArtSpace</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="previous_hint">Go to previous artwork</string>
+    <string name="next_hint">Go to next artwork</string>
+    <string name="image_description">Image of %s</string>
+    <string name="author_year_format">%1$s, %2$s</string>
+    <string name="image_description_placeholder">Artwork image</string>
+
 </resources>
