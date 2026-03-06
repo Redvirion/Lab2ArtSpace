@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--<integer-array name="art_image_ids">
+        <item>@drawable/art1</item>
+        <item>@drawable/art2</item>
+        <item>@drawable/art3</item>
+        <item>@drawable/art4</item>
+        <item>@drawable/art5</item>
+    </integer-array>-->
+
+    <string-array name="art_titles">
+        <item>Утро в сосновом бору</item>
+        <item>Запорожцы пишут письмо турецкому султану</item>
+        <item>Морская гавань при заходе солнца</item>
+        <item>Вид на залив святого Марка</item>
+        <item>Рю де Кастильоне</item>
+    </string-array>
+
+    <string-array name="art_authors">
+        <item>Шишкин, Иван </item>
+        <item>Илья Ефимович Репин</item>
+        <item>Андрэ Ленотр</item>
+        <item>Каналетто (Джованни Антонио Каналь)</item>
+        <item>Джузеппе Канелла</item>
+    </string-array>
+
+    <string-array name="art_years">
+        <item>1889</item>
+        <item>1890</item>
+        <item>1693</item>
+        <item>1768</item>
+        <item>1829</item>
+    </string-array>
+
+</resources>
